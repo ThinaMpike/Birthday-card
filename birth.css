@@ -1,0 +1,73 @@
+body {
+  text-align: center;
+  color: white;
+  background-color: #a2d2ff;
+  
+}
+
+#bff-img {
+  width: 150px;
+  border-radius: 50%;
+  border: 5px solid #EFB0C9;
+}
+
+h1,h2,h3 {
+  text-shadow: 0px 0px 1px black;
+  
+}
+
+#bday-age {
+  background-color: #EFB0C9;
+  padding: 5px 9px;
+  border-radius: 5px;
+  margin: 5px 0 10px 0;
+}
+
+
+#bday-date {
+  margin: 0;
+  background-color: #EFB0C9;
+  padding: 5px 9px;
+  border-radius: 5px;
+
+}
+
+
+#header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gift-section {
+  margin-top: 50px;
+}
+
+.gift-hint {
+  margin-top: 0;
+}
+
+.gift-title {
+  margin-bottom: 10px;
+}
+
+.gift-image {
+  margin: 0 auto;
+  width: 400px;
+  height: 400px;
+  border: 6px solid white;
+  border-radius: 10px;
+  background-image: url("images/gift\ box.webp");
+  background-size: cover;
+
+} 
+
+#gift-image-happy:hover {
+  background-image: url("images/happy.webp");
+  cursor: pointer;
+}
+
+#gift-image-reaction:hover {
+  background-image: url("images/reaction.gif");
+  cursor: pointer;
+}
